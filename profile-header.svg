@@ -41,13 +41,10 @@
     <circle cx="1000" cy="265" r="5"/>
   </g>
 
-  <rect x="64" y="48" width="164" height="27" rx="13.5" fill="#163A3B" stroke="#80CBC4" stroke-opacity="0.55"/>
-  <text x="82" y="66" fill="#80CBC4" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="700" letter-spacing="2">01 / IDENTITY</text>
-
-  <text x="62" y="143" fill="#F0F6FC" font-family="Arial, Helvetica, sans-serif" font-size="43" font-weight="700" letter-spacing="1.1">CHOWDHURY TAKRIM RAFI</text>
-  <text x="65" y="190" fill="#80CBC4" font-family="Arial, Helvetica, sans-serif" font-size="25" font-weight="600">Curiosity, translated into code.</text>
-  <text x="66" y="239" fill="#C9D1D9" font-family="Arial, Helvetica, sans-serif" font-size="15" letter-spacing="1.1">COMPUTER SCIENCE &amp; ENGINEERING  ·  UNIVERSITY OF ASIA PACIFIC</text>
-  <text x="66" y="270" fill="#8B949E" font-family="Arial, Helvetica, sans-serif" font-size="13" letter-spacing="1.6">BANGLADESH  /  EXPLORE → UNDERSTAND → EXPERIMENT → BUILD</text>
+  <text x="62" y="116" fill="#F0F6FC" font-family="Arial, Helvetica, sans-serif" font-size="43" font-weight="700" letter-spacing="1.1">CHOWDHURY TAKRIM RAFI</text>
+  <text x="65" y="163" fill="#80CBC4" font-family="Arial, Helvetica, sans-serif" font-size="25" font-weight="600">Curiosity, translated into code.</text>
+  <text x="66" y="212" fill="#C9D1D9" font-family="Arial, Helvetica, sans-serif" font-size="15" letter-spacing="1.1">COMPUTER SCIENCE &amp; ENGINEERING  ·  UNIVERSITY OF ASIA PACIFIC</text>
+  <text x="66" y="243" fill="#8B949E" font-family="Arial, Helvetica, sans-serif" font-size="13" letter-spacing="1.6">BANGLADESH  /  EXPLORE → UNDERSTAND → EXPERIMENT → BUILD</text>
 
   <rect x="64" y="294" width="1072" height="2" rx="1" fill="url(#accent)" opacity="0.72"/>
 </svg>

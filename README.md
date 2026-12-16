@@ -1,11 +1,11 @@
 <!--
   GitHub profile README for @rafitakrim
   Place this file in the root of the public repository named exactly: rafitakrim
-  Keep assets/profile-header.svg in the same repository for the custom header.
+  Keep profile-header.svg beside README.md in the repository root for the custom header.
 -->
 
 <p align="center">
-  <img src="assets/profile-header.svg" alt="Chowdhury Takrim Rafi — Curiosity, translated into code. Computer Science and Engineering student in Bangladesh." width="100%" />
+  <img src="./profile-header.svg" alt="Chowdhury Takrim Rafi — Curiosity, translated into code. Computer Science and Engineering student in Bangladesh." width="100%" />
 </p>
 
 <p align="center">
