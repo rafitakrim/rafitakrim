@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="330" viewBox="0 0 1200 330" role="img" aria-labelledby="title desc">
+  <title id="title">Chowdhury Takrim Rafi</title>
+  <desc id="desc">Dark technical header with connected teal, blue, and violet paths. Curiosity, translated into code.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0D1117"/>
+      <stop offset="1" stop-color="#111B2A"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#80CBC4"/>
+      <stop offset="0.55" stop-color="#58A6FF"/>
+      <stop offset="1" stop-color="#BC8CFF"/>
+    </linearGradient>
+    <pattern id="grid" width="34" height="34" patternUnits="userSpaceOnUse">
+      <path d="M34 0H0V34" fill="none" stroke="#9FB3C8" stroke-opacity="0.07" stroke-width="1"/>
+    </pattern>
+    <radialGradient id="glow">
+      <stop offset="0" stop-color="#58A6FF" stop-opacity="0.18"/>
+      <stop offset="1" stop-color="#58A6FF" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+
+  <rect width="1200" height="330" rx="22" fill="url(#bg)"/>
+  <rect width="1200" height="330" rx="22" fill="url(#grid)"/>
+  <circle cx="1040" cy="120" r="250" fill="url(#glow)"/>
+
+  <g fill="none" stroke="url(#accent)" stroke-width="2" stroke-linecap="round" opacity="0.78">
+    <path d="M760 0V58H850V102H965V145H1200"/>
+    <path d="M820 330V275H920V232H1040V192H1200" opacity="0.75"/>
+    <path d="M1090 0V45H1140V82H1200" opacity="0.6"/>
+    <path d="M930 330V295H1000V265H1080" opacity="0.55"/>
+  </g>
+  <g fill="#0D1117" stroke="url(#accent)" stroke-width="2">
+    <circle cx="760" cy="58" r="5"/>
+    <circle cx="850" cy="102" r="5"/>
+    <circle cx="965" cy="145" r="5"/>
+    <circle cx="820" cy="275" r="5"/>
+    <circle cx="920" cy="232" r="5"/>
+    <circle cx="1040" cy="192" r="5"/>
+    <circle cx="1140" cy="82" r="5"/>
+    <circle cx="1000" cy="265" r="5"/>
+  </g>
+
+  <rect x="64" y="48" width="164" height="27" rx="13.5" fill="#163A3B" stroke="#80CBC4" stroke-opacity="0.55"/>
+  <text x="82" y="66" fill="#80CBC4" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="700" letter-spacing="2">01 / IDENTITY</text>
+
+  <text x="62" y="143" fill="#F0F6FC" font-family="Arial, Helvetica, sans-serif" font-size="43" font-weight="700" letter-spacing="1.1">CHOWDHURY TAKRIM RAFI</text>
+  <text x="65" y="190" fill="#80CBC4" font-family="Arial, Helvetica, sans-serif" font-size="25" font-weight="600">Curiosity, translated into code.</text>
+  <text x="66" y="239" fill="#C9D1D9" font-family="Arial, Helvetica, sans-serif" font-size="15" letter-spacing="1.1">COMPUTER SCIENCE &amp; ENGINEERING  ·  UNIVERSITY OF ASIA PACIFIC</text>
+  <text x="66" y="270" fill="#8B949E" font-family="Arial, Helvetica, sans-serif" font-size="13" letter-spacing="1.6">BANGLADESH  /  EXPLORE → UNDERSTAND → EXPERIMENT → BUILD</text>
+
+  <rect x="64" y="294" width="1072" height="2" rx="1" fill="url(#accent)" opacity="0.72"/>
+</svg>
