@@ -23,15 +23,15 @@
 
 ---
 
-## 🧭 01 / A LITTLE ABOUT ME
+## 🧭  A LITTLE ABOUT ME
 
-I'm **Chowdhury Takrim Rafi**, a Computer Science & Engineering student at the **University of Asia Pacific, Bangladesh**.
+I am **Chowdhury Takrim Rafi**, a Computer Science & Engineering student at the **University of Asia Pacific, Bangladesh**.
 
-I'm interested in the ideas and systems behind technology: how things work, why problems happen, and how thoughtful experimentation can turn an idea into something useful. I enjoy learning unfamiliar concepts, adapting to new challenges, and connecting what I learn with practical problem-solving.
+I am interested in the ideas and systems behind technology: how things work, why problems happen, and how thoughtful experimentation can turn an idea into something useful. I enjoy learning unfamiliar concepts, adapting to new challenges, and connecting what I learn with practical problem-solving.
 
-My guiding thought is simple: **stay curious, understand deeply, and keep building.**
+My guiding thought is simple: **stay curious, understand deeply and keep building.**
 
-## 🧠 02 / HOW I APPROACH PROBLEMS
+## 🧠  HOW I APPROACH PROBLEMS
 
 I prefer to understand a problem before rushing into implementation. My usual approach is to:
 
@@ -45,11 +45,11 @@ I prefer to understand a problem before rushing into implementation. My usual ap
 - **Clarify the problem** — identify what needs to be solved and why.
 - **Break it down** — turn a large challenge into smaller, understandable parts.
 - **Explore approaches** — compare possible ways forward before choosing one.
-- **Learn by experimenting** — test ideas, learn from the result, and refine the solution.
+- **Learn by experimenting** — test ideas, learn from the result and refine the solution.
 
 I see problem-solving as a learning process, not just a race to the answer.
 
-## 💻 03 / MY TOOLKIT
+## 💻  MY TOOLKIT
 
 These are technologies I have studied and worked with as part of my learning. The badges identify tools and topics, **not proficiency rankings**.
 
@@ -78,33 +78,31 @@ These are technologies I have studied and worked with as part of my learning. Th
   <img src="https://img.shields.io/badge/VS_Code-007ACC?style=flat-square&amp;logo=visualstudiocode&amp;logoColor=white" alt="Visual Studio Code" />
 </p>
 
-## 🔭 04 / WHAT I'M EXPLORING
+## 🔭 WHAT I'M EXPLORING
 
-I'm continuing to build my foundations and explore areas that connect software, intelligence, and information:
+I'm continuing to build my foundations and explore areas that connect software, intelligence and information:
 
-- **Software development** — understanding how to shape ideas and requirements into useful software.
-- **Artificial intelligence** — learning the principles behind systems that identify patterns and support decisions.
-- **Data engineering & analytics** — exploring how data is collected, organized, processed, and interpreted.
-- **Computer science fundamentals** — strengthening the concepts that help me understand technologies beyond their surface-level use.
+- **Software development** — Understanding how to shape ideas and requirements into useful software.
+- **Artificial intelligence** — Learning the principles behind systems that identify patterns and support decisions.
+- **Data engineering & analytics** — Exploring how data is collected, organized, processed, and interpreted.
+- **Computer science fundamentals** — Strengthening the concepts that help me understand technologies beyond their surface-level use.
 
 These are **learning directions and areas of curiosity**, not claims of professional specialization.
 
-## 🤝 05 / BEYOND THE CODE
+## 🤝  BEYOND THE CODE
 
-Technology is built with people as well as tools. Experiences outside the classroom have helped me practise communication, adaptability, coordination, and working with different teams.
+Technology is built with people as well as tools. Experiences outside the classroom have helped me practice communication, adaptability, coordination and working with different teams.
 
 A few parts of that journey:
 
 - **Hackathon Valley** — Campus Ambassador
 - **CARO** — Campus Ambassador
 - **BYSDO** — Ignite Internship participant
-- **TEDx Dhanmondi** — Guest Experience
-- **University & student communities** — engagement, event coordination, and content-writing responsibilities
-- **LinkedIn Community Bangladesh (LCB)** — community engagement
+- **LinkedIn Community Bangladesh (LCB)** — Community engagement
 
-I value these experiences for the conversations, teamwork, and new perspectives they bring—not just the titles attached to them.
+I value these experiences for the conversations, teamwork and new perspectives they bring—not just the titles attached to them.
 
-## 🌐 06 / LET'S CONNECT
+## 🌐 LET'S CONNECT
 
 I'm happy to meet people who enjoy exchanging ideas, learning together, and approaching challenges with curiosity. Feel free to reach out.
 
